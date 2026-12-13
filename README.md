@@ -1,4 +1,4 @@
-
+![Professional Banner](./banner.png)
 <h1 align="center">Hi, I'm Sumaiya Khondoker Nabila</h1>
 
 <p align="center">
