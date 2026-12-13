@@ -1,16 +1,59 @@
-## Hi there 👋
 
-<!--
-**sumaiyakhondoker/sumaiyakhondoker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Sumaiya Khondoker Nabila</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&size=23&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;React+%26+Next.js+Developer;Building+Real-World+Web+Applications" alt="Typing SVG" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I'm a Full-Stack Developer with a Diploma in Computer Science and Technology. I enjoy building responsive web applications, developing REST APIs, and solving real-world problems.
+
+- Working with React, Next.js, TypeScript and Node.js.
+- Experienced in database-driven applications and authentication.
+- Interested in clean code and software development.
+- Open to software development opportunities.
+- Based in Dhaka, Bangladesh.
+
+## Technology Stack
+
+### Programming Languages
+![Languages](https://skillicons.dev/icons?i=js,ts,java,py)
+
+### Frontend Development
+![Frontend](https://skillicons.dev/icons?i=html,css,react,nextjs,redux,tailwind)
+
+### Backend Development
+![Backend](https://skillicons.dev/icons?i=nodejs,express,firebase)
+
+### Database & ORM
+![Database](https://skillicons.dev/icons?i=mongodb,postgres,prisma)
+
+### Tools & Platforms
+![Tools](https://skillicons.dev/icons?i=git,github,postman,vercel)
+
+## Featured Projects
+
+| Project | Description | Links |
+|---|---|---|
+| GridLine | Power management, outage tracking and electricity billing platform | [Live](https://load-shedding-frontend-assignment-7.vercel.app) · [Frontend](https://github.com/sumaiyakhondoker/Load-shedding-and-power-management-frontend) · [Backend](https://github.com/sumaiyakhondoker/Load-shedding-and-power-management-backend) |
+| RentNest | Property rental platform with role-based dashboards and payments | [Live](https://rent-nest-frontend-nine.vercel.app) · [Frontend](https://github.com/sumaiyakhondoker/RentNest-Frontend) · [Backend](https://github.com/sumaiyakhondoker/RentNest) |
+| Real-Time Chat App | Private messaging with Socket.IO and online status tracking | [Live](https://fullstack-chat-app-616m.onrender.com) · [Code](https://github.com/sumaiyakhondoker/fullstack-chat-app) |
+| E-commerce Platform | Online shopping platform with product and order management | [Live](https://e-commerce-frontend-two-umber.vercel.app) · [Code](https://github.com/sumaiyakhondoker/E-commerce-App) |
+
+## GitHub Statistics
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sumaiyakhondoker&show_icons=true&theme=tokyonight" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumaiyakhondoker&layout=compact&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=sumaiyakhondoker&theme=tokyonight" />
+</p>
+
+## Connect With Me
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:8umaiyakhondoker@gmail.com)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/sumaiyakhondoker)
