@@ -41,16 +41,17 @@ I'm a Full-Stack Developer with a Diploma in Computer Science and Technology. I 
 | Real-Time Chat App | Private messaging with Socket.IO and online status tracking | [Live](https://fullstack-chat-app-616m.onrender.com) · [Code](https://github.com/sumaiyakhondoker/fullstack-chat-app) |
 | E-commerce Platform | Online shopping platform with product and order management | [Live](https://e-commerce-frontend-two-umber.vercel.app) · [Code](https://github.com/sumaiyakhondoker/E-commerce-App) |
 
+
 ## GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sumaiyakhondoker&show_icons=true&theme=tokyonight" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumaiyakhondoker&layout=compact&theme=tokyonight" />
+  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumaiyakhondoker&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=sumaiyakhondoker&theme=tokyonight" />
+  <img width="55%" src="https://streak-stats.demolab.com/?user=sumaiyakhondoker&theme=tokyonight&hide_border=true&hide_current_streak=true&hide_longest_streak=true" />
 </p>
+
 
 ## Connect With Me
 
