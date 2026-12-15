@@ -43,12 +43,14 @@ I'm a Full-Stack Developer with a Diploma in Computer Science and Technology. I 
 
 
 
+
 ## GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumaiyakhondoker&layout=compact&theme=tokyonight&hide_border=true&card_width=450" />
-  <img width="48%" src="https://streak-stats.demolab.com/?user=sumaiyakhondoker&theme=tokyonight&hide_border=true&hide_current_streak=true&hide_longest_streak=true&card_width=450" />
+  <img width="48%" align="middle" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumaiyakhondoker&layout=compact&theme=tokyonight&hide_border=true&card_width=400" />
+  <img width="48%" align="middle" src="https://streak-stats.demolab.com/?user=sumaiyakhondoker&theme=tokyonight&hide_border=true&hide_current_streak=true&hide_longest_streak=true&card_width=460&card_height=170" />
 </p>
+
 
 
 
