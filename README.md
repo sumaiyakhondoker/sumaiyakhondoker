@@ -15,7 +15,7 @@
 - 🗄️ Database: **MongoDB, PostgreSQL, Prisma ORM**.
 - 🌱 Interested in clean code, problem-solving, and software development.
 - 💼 Open to internships and junior software development opportunities.
-- 📫 Feel free to reach me out **[Email](8umaiyakhondoker@gmail.com)**
+- 📫 Feel free to reach out to me via **[Email](mailto:8umaiyakhondoker@gmail.com)**
 - 🌐 [Portfolio](https://portfolio-of-nabila.vercel.app/) | [Resume](https://drive.google.com/file/d/1x3urWGb327vOBqLGYexfnmFOpmalhGTU/view?usp=sharing)
 
 ## Technology Stack
